@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mangoquake Links</title>
+<meta name="claude:search" content="A link-in-bio page for the Mangoquake channel. Visitors tap big buttons to get the free video-making guide, watch on YouTube, follow on Instagram, book a 30-minute one-to-one session, or donate to support the channel. Warm cream and mango-orange style with a cartoon mango in sunglasses, like a Linktree page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: playful, sunny, quick to tap
+   IDEA: a juicy fruit sticker sheet — the links are fat stickers
+   PICTURE: the mango in sunglasses, bobbing, with a quake wobble
+   COLOUR and TYPE: cream ground, dark brown ink, mango orange + yellow; Fredoka + Nunito
+   LAYOUT: one centred phone-width column, logo, name, five buttons, footer */
+:root{color-scheme:light dark;--bg:light-dark(#fff4e0,#2a1a10);--ink:light-dark(#4a2a14,#fff1dc);--org:#ff8a1f;--yel:#ffc93c;--card:light-dark(#ffffff,#3a2617);--soft:light-dark(#8a6243,#d9b894)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;background-image:radial-gradient(circle at 15% 10%,color-mix(in srgb,var(--yel) 35%,transparent) 0 120px,transparent 121px),radial-gradient(circle at 90% 85%,color-mix(in srgb,var(--org) 25%,transparent) 0 160px,transparent 161px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:480px;margin:0 auto;padding:40px 20px 32px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.logo{width:150px;height:150px;animation:bob 3.2s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-8px) rotate(3deg)}}
+h1{font:700 44px/1.05 Fredoka,sans-serif;margin:14px 0 6px;letter-spacing:-.5px}
+h1 b{color:var(--org)}
+.tag{margin:0 0 28px;color:var(--soft);max-width:34ch}
+</style>
+<main class="wrap">
+  <svg class="logo" viewBox="0 0 200 200" role="img" aria-label="Mangoquake mango in sunglasses">
+    <defs>
+      <radialGradient id="m" cx="35%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe066"/><stop offset=".55" stop-color="#ffa62b"/><stop offset="1" stop-color="#f0641e"/></radialGradient>
+    </defs>
+    <ellipse cx="100" cy="186" rx="52" ry="8" fill="#000" opacity=".12"/>
+    <path d="M100 30c44 0 70 38 66 82-4 46-36 70-70 70-36 0-64-26-62-66 2-44 22-86 66-86z" fill="url(#m)" stroke="#4a2a14" stroke-width="5"/>
+    <path d="M104 32c4-14 14-22 26-24" fill="none" stroke="#4a2a14" stroke-width="6" stroke-linecap="round"/>
+    <path d="M118 22c14-12 34-10 42-2-12 10-30 12-42 2z" fill="#5cb85c" stroke="#4a2a14" stroke-width="4"/>
+    <path d="M52 90h96" stroke="#4a2a14" stroke-width="6" stroke-linecap="round"/>
+    <rect x="52" y="86" width="40" height="26" rx="10" fill="#2b1a0e"/>
+    <rect x="108" y="86" width="40" height="26" rx="10" fill="#2b1a0e"/>
+    <path d="M60 92l12 0M116 92l12 0" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M76 138q24 18 48 0" fill="none" stroke="#4a2a14" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="70" cy="58" rx="12" ry="7" fill="#fff" opacity=".45" transform="rotate(-30 70 58)"/>
+  </svg>
+  <h1>Mango<b>quake</b></h1>
+  <p class="tag">Want to make animated Shorts like mine? Get my free step-by-step guide below.</p>
+
+<style>
+.links{list-style:none;margin:0;padding:0;width:100%;display:grid;gap:14px}
+.btn{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 18px;border-radius:20px;background:var(--card);color:var(--ink);text-decoration:none;border:3px solid var(--ink);box-shadow:0 6px 0 var(--ink);transition:transform .12s,box-shadow .12s;text-align:start}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--ink)}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--ink)}
+.btn:focus-visible{outline:3px solid var(--org);outline-offset:4px}
+.btn.main{background:var(--org);color:#2b1a0e}
+.ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--yel)}
+.btn.main .ic{background:#fff4e0}
+.ic svg{width:22px;height:22px}
+.t{display:block;font:700 18px/1.2 Fredoka,sans-serif}
+.s{display:block;font-size:14px;opacity:.8}
+</style>
+  <ul class="links">
+    <li><a class="btn main" href="https://mangoquake.github.io" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#4a2a14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5M9 8h5"/></svg></span>
+      <span><span class="t">Free guide for video making</span><span class="s">How I make these animated Shorts</span></span></a></li>
+    <li><a class="btn" href="https://www.youtube.com/@mangoquake" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="#ff0000"/><path d="M10 9l5 3-5 3z" fill="#fff"/></svg></span>
+      <span><span class="t">Watch on YouTube</span><span class="s">New Shorts and Junk Car Rivals</span></span></a></li>
+    <li><a class="btn" href="https://www.instagram.com/mango_quake?lqvp=MWxsY3dlb3Q3NWVmbg%3D%3D&amp;utm_source=qr" rel="noopener">
+      <span class="ic" style="background:linear-gradient(45deg,#feda75,#fa7e1e 35%,#d62976 65%,#962fbf)"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="#fff" stroke="none"/></svg></span>
+      <span><span class="t">Follow on Instagram</span><span class="s">Reels and Junk Car Rivals</span></span></a></li>
+    <li><a class="btn" href="https://mangoquake.gumroad.com/l/uhsdt" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#4a2a14" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <span><span class="t">Book a 30-min 1-to-1 call</span><span class="s">Private session, extra tips and skills · $20</span></span></a></li>
+    <li><a class="btn" href="https://mangoquake.gumroad.com/l/gaifk" rel="noopener">
+      <span class="ic" style="background:#ffd6d6"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-9-9a5 5 0 0 1 9-4 5 5 0 0 1 9 4c-2 4.6-9 9-9 9z" fill="#e63946" stroke="#4a2a14" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+      <span><span class="t">Support Mangoquake</span><span class="s">Enjoying the videos? Buy me a mango</span></span></a></li>
+  </ul>
+
+<style>
+.foot{margin-top:30px;font-size:13px;color:var(--soft)}
+</style>
+  <p class="foot">Made with mangoes by Mangoquake</p>
+</main>
+</body>
+</html>
